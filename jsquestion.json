@@ -1,0 +1,84 @@
+ {
+    "quiztitle":"JavaScript Basics Quiz",
+      "quizDescription": "Test your knowledge in JavaScript fundamentals.",
+    "question":[
+        {
+            "id":1,
+            "questionText":"Which company developed JavaScript?",
+            "options":[
+                 "Netscape",
+                "Microsoft",
+                "Google",
+                "Oracle"
+            ],
+            "correctAnswer":"Netscape"
+        },
+        {
+            "id":2,
+            "questionText":"Which symbol is used for comments in JavaScript?",
+            "options":[
+                  "//",
+                "/* */", 
+                "#",
+                "<!-- -->"
+            ],
+            "correctAnswer":"//"
+        },
+         {
+            "id": 3,
+            "questionText": "Which method is used to parse a JSON string in JavaScript?",
+            "options": [
+                "JSON.parse()",
+                "JSON.stringify()",
+                "JSON.toObject()",
+                "parse.JSON()"
+            ],
+            "correctAnswer": "JSON.parse()"
+        },
+         {
+            "id": 4,
+            "questionText": "How do you declare a variable in JavaScript (ES6)?",
+            "options": ["var x;", "let x;", "const x;", "All of the above"],
+            "correctAnswer": "All of the above"
+        },
+         {
+            "id": 5,
+            "questionText": "What will 'typeof null' return in JavaScript?",
+            "options": ["null", "undefined", "object", "boolean"],
+            "correctAnswer": "object"
+        },
+         {
+            "id":6,
+            "questionText": "Which keyword is used to define a constant in JavaScript?",
+            "options": ["var", "let", "constant", "const"],
+            "correctAnswer": "const"
+         },
+          {
+            "id": 7,
+            "questionText": "Which built-in method is used to convert a number to a string in JavaScript?",
+            "options": ["toString()", "parseInt()", "Stringify()", "convert()"],
+            "correctAnswer": "toString()"
+        },
+        {
+            "id": 8,
+            "questionText": "What is the output of: console.log(2 + '2')?",
+            "options": ["4", "22", "NaN", "undefined"],
+            "correctAnswer": "22"
+            }, 
+         {
+            "id": 9,
+            "questionText": "Which function is used to schedule code execution after a delay?",
+            "options": ["setInterval()", "setTimeout()", "delay()", "sleep()"],
+            "correctAnswer": "setTimeout()"
+         },
+           {
+            "id": 10    ,
+            "questionText": "Inside which HTML element do we put the JavaScript?",
+            "options": ["<javascript>", "<js>", "<script>", "<code>"],
+            "correctAnswer": "<script>"
+         }
+
+
+    ]
+
+ }
